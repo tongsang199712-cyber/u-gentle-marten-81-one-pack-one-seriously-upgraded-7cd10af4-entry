@@ -1,0 +1,18 @@
+make.fun bounty: u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4
+"One Pack, One Seriously Upgraded Bowl" — $2, program/v1 judged-artifact.
+
+Write one complete recipe for upgrading a single pack of instant noodles:
+exact amounts for the broth boost, the protein, the vegetables, the egg
+and the toppings, step-by-step cooking with times and heat, two variation
+ideas, and three tips for a bowl that stays rich, balanced and not soggy.
+The program (main.ts, Node 22) writes the recipe text to /output/entry.txt.
+The gate requires UTF-8 text of 1 to 1000 characters, not only whitespace.
+An AI judge then compares recipes two at a time on how delicious the bowl
+sounds, how inventive the upgrade is, and how clearly a beginner could
+cook it. The top placed recipe takes the whole $2 reward.
+
+Build the entry in
+~/workspace/makefun/entries/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/
+with main.ts, README.md (three live make.fun badges), package.json,
+MIT LICENSE, .makefun/owner.json and this prompt.txt. Verify locally with
+node main.ts and check the output is within 1-1000 characters.
